@@ -1,18 +1,18 @@
-### Int
+### Integers
 Ints are signed 32-bit integers.
 
 ```kaiper
 1
 ```
 
-### Number
+### Numbers
 Numbers are signed 64-bit double precision.
 
 ```kaiper
 1.234
 ```
 
-### Null
+### Nulls
 Kaiper has the `null` value.
 
 ```kaiper
@@ -48,7 +48,7 @@ array[0]
 array[0] = "Hello"
 ```
 
-### Dictionary
+### Dictionaries
 Dictionaries are Kaiper's maps. The keys and values can be of any type.
 ```kaiper
 ["key": "value", 1: 2]
