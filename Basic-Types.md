@@ -81,8 +81,9 @@ x: 1, 2
 ### Anonymous Functions
 Functions are first class constructs in Kaiper. More information on the [Functions wiki page](../Functions).
 
-```
-def(args...) {}
-{ args... -> }
-_ + 0
+```kaiper
+def(args...) { expr }
+def(args...) = expr
+def { args... -> expr }
+def _ + 0
 ```
