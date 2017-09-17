@@ -1,5 +1,6 @@
 Kaiper has functions, which are invocable objects.
 
+Named and anonymous functions with bodies:
 ```kaiper
 def [name](parameters...) = expression
 
@@ -8,6 +9,14 @@ def [name](parameters...) {
 }
 ```
 
+Implicit and lambda functions:
+```kaiper
+def { parameters... -> statements }
+
+def _ + _
+```
+
+Examples:
 ```kaiper
 def add(x, y) = x + y
 
